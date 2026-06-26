@@ -1,0 +1,27 @@
+{
+  "skill_name": "html-to-pdf-1to1",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把 examples/reports/static_report.html 转成 PDF，尽量保持原布局，输出到同目录。",
+      "expected_output": "生成与源 HTML 同目录、同 basename 的 PDF；文件非空；流程明确包含存在性校验与转换结果校验。",
+      "files": [
+        "examples/reports/static_report.html"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "发我这个 HTML 的 PDF 版本，版式别乱：examples/reports/cjk_report.html",
+      "expected_output": "识别这是 HTML→PDF 导出请求；生成 PDF；保留报告型版式；若需要交付则走文件发送而不是贴正文。",
+      "files": [
+        "examples/reports/cjk_report.html"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "把 documents/reports/not_exists_demo.html 导出成 PDF。",
+      "expected_output": "清晰报错源 HTML 不存在，并给出缺失路径；不假装成功，不生成空 PDF。",
+      "files": []
+    }
+  ]
+}

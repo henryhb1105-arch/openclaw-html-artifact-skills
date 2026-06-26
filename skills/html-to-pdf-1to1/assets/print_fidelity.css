@@ -1,0 +1,8 @@
+html, body, h1, h2, h3, h4, h5, h6, p, li, div, span, a, strong, em {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif !important;
+}
+
+@page {
+  size: A4;
+  margin: 14mm;
+}
